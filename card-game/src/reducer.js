@@ -55,7 +55,7 @@ export const gameReducer = (state, action) => {
                 flippedCards: [],
             };
 
-        case 'TYPE_CARD':
+        case 'TRAP_CARD':
             return {
                 ...state,
                 cards: state.cards.map(card =>
